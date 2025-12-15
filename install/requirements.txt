@@ -1,0 +1,5 @@
+matplotlib==3.10.1
+numpy==2.2.3
+obspy==1.4.1
+pandas==2.2.3
+scipy==1.15.2
